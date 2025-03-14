@@ -1,4 +1,4 @@
-# Home - Chatbot com ChromaDB e Gemini AI
+# Chatbot com ChromaDB e Gemini AI
 
 ## Introdução
 Bem-vindo à documentação do **Chatbot com ChromaDB e Gemini AI**! Este projeto é um chatbot inteligente que utiliza o **Gemini AI** para gerar respostas e o **ChromaDB** para armazenar e recuperar contexto de conversas passadas. O objetivo é criar um assistente virtual mais dinâmico e eficiente, capaz de aprender com interações anteriores.
