@@ -24,7 +24,7 @@ Abaixo está o progresso das tarefas planejadas para a criação da persona da I
 | Testar variações de personalidades em diálogos reais | ⏳ Pendente      | 
 | Otimização e refinamento com feedback de testes      | ⏳ Pendente      | 
 
-### 📊 **Progresso Geral do Projeto: 8%**
+### 📊 **Progresso Geral do Projeto: 5%**
 
 ```
 █░░░░░░░░░░░░░░░░░░░░░░░░░ 5%
